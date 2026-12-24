@@ -133,10 +133,10 @@ GIS means working with data on a map. This feature answers one question: **what 
 <td width="25%"><img src="assets/screens/05-climate-risk.webp" alt="Climate risk: April floods in 6 of the last 10 years, with a month by month chart"></td>
 </tr>
 <tr>
-<td align="center"><sub>Draw the field once</sub></td>
-<td align="center"><sub>Land report with confidence</sub></td>
-<td align="center"><sub>Crops ranked, then rotated</sub></td>
-<td align="center"><sub>Ten years of risk</sub></td>
+<td align="center">Draw the field once</td>
+<td align="center">Land report with confidence</td>
+<td align="center">Crops ranked, then rotated</td>
+<td align="center">Ten years of risk</td>
 </tr>
 </table>
 
@@ -245,11 +245,11 @@ There are 18 modules and one AI agent. Each is explained in [docs/features.md](d
 <td width="20%"><img src="assets/screens/05-climate-risk.webp" alt="Ten years of flood risk for one field"></td>
 </tr>
 <tr>
-<td align="center"><sub>1. Home</sub></td>
-<td align="center"><sub>2. Mark the field</sub></td>
-<td align="center"><sub>3. Land report</sub></td>
-<td align="center"><sub>4. Crops and rotation</sub></td>
-<td align="center"><sub>5. Climate risk</sub></td>
+<td align="center">1. Home</td>
+<td align="center">2. Mark the field</td>
+<td align="center">3. Land report</td>
+<td align="center">4. Crops and rotation</td>
+<td align="center">5. Climate risk</td>
 </tr>
 <tr>
 <td><img src="assets/screens/06-voice-agent.webp" alt="Voice agent chat in Bangla with a confirmation card"></td>
@@ -259,11 +259,11 @@ There are 18 modules and one AI agent. Each is explained in [docs/features.md](d
 <td><img src="assets/screens/10-damage-report.webp" alt="Damage report with photos and days under water"></td>
 </tr>
 <tr>
-<td align="center"><sub>6. Voice agent</sub></td>
-<td align="center"><sub>7. Disease check</sub></td>
-<td align="center"><sub>8. Crop health</sub></td>
-<td align="center"><sub>9. Flood warning</sub></td>
-<td align="center"><sub>10. Damage report</sub></td>
+<td align="center">6. Voice agent</td>
+<td align="center">7. Disease check</td>
+<td align="center">8. Crop health</td>
+<td align="center">9. Flood warning</td>
+<td align="center">10. Damage report</td>
 </tr>
 <tr>
 <td><img src="assets/screens/11-crop-loss.webp" alt="Crop loss of 32 to 42 percent in three zones"></td>
@@ -273,11 +273,11 @@ There are 18 modules and one AI agent. Each is explained in [docs/features.md](d
 <td><img src="assets/screens/15-money-dashboard.webp" alt="Money dashboard with a profit of Tk 64,800"></td>
 </tr>
 <tr>
-<td align="center"><sub>11. Crop loss</sub></td>
-<td align="center"><sub>12. Harvest and prices</sub></td>
-<td align="center"><sub>13. Buyer matches</sub></td>
-<td align="center"><sub>14. Offer and order</sub></td>
-<td align="center"><sub>15. Money dashboard</sub></td>
+<td align="center">11. Crop loss</td>
+<td align="center">12. Harvest and prices</td>
+<td align="center">13. Buyer matches</td>
+<td align="center">14. Offer and order</td>
+<td align="center">15. Money dashboard</td>
 </tr>
 </table>
 
