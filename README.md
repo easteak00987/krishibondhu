@@ -12,11 +12,13 @@
 ![Languages: Bangla and English](https://img.shields.io/badge/languages-Bangla%20and%20English-1F5A3F)
 ![License: MIT](https://img.shields.io/badge/license-MIT-6B6B6B)
 
-[Proposal (PDF)](docs/proposal.pdf) &nbsp;|&nbsp; [Features](docs/features.md) &nbsp;|&nbsp; [Architecture](docs/architecture.md) &nbsp;|&nbsp; [Logic](docs/logic.md) &nbsp;|&nbsp; [Data and AI](docs/data-and-ai.md) &nbsp;|&nbsp; [Roadmap](docs/roadmap.md)
+[**Demo video**](https://www.youtube.com/watch?v=VMaH4DHEAuY) &nbsp;|&nbsp; [Proposal (PDF)](docs/proposal.pdf) &nbsp;|&nbsp; [Features](docs/features.md) &nbsp;|&nbsp; [Architecture](docs/architecture.md) &nbsp;|&nbsp; [Logic](docs/logic.md) &nbsp;|&nbsp; [Data and AI](docs/data-and-ai.md) &nbsp;|&nbsp; [Roadmap](docs/roadmap.md)
 
 </div>
 
 **This is a design-stage project by Team FOUR04.** You will find documents, diagrams, screens and plans here, but no app yet. We will write the core code during the 24-hour final on 19 and 20 February 2027, as the event rules ask.
+
+**Watch the demo video:** [KrishiBondhu: One Farmer, One Season](https://www.youtube.com/watch?v=VMaH4DHEAuY)
 
 ## In one minute
 
